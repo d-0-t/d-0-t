@@ -59,7 +59,7 @@ If the repository is unavailable, I can share it on request for recruitment purp
 <img src="https://github.com/d-0-t/demos/blob/main/media/skeletons.jpg" alt="Snek 2026 Video Game Title Screen" width="180">
 
 ### 🖼️ Fix image blending in Dark Mode (plugin) | [Repo](https://github.com/d-0-t/fix-darkmode-image-blending)
-Tired of websites having invisibly dark product images while browsing in Dark Mode? This tiny browser extension neutralizes Tailwind's `.mix-blend-multiply` per site.
+Tired of websites having invisibly dark product images while browsing in Dark Mode? This tiny browser extension neutralizes `mix-blend-mode` per site.
 <table>
   <tr>
     <td align="center" width="180">
